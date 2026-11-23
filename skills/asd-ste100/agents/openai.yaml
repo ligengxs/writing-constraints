@@ -1,4 +1,4 @@
 interface:
   display_name: "ASD-STE100"
-  short_description: "Draft and review clear technical documentation"
-  default_prompt: "Use $asd-ste100 to write or review this technical documentation with ASD-STE100 as a writing reference."
+  short_description: "Draft and review clear, consistent technical documentation"
+  default_prompt: "Use $asd-ste100 as a writing reference. Preserve technical meaning, terminology, requirements, and document artifacts; improve clarity and flag unresolved facts."
