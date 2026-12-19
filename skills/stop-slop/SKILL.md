@@ -24,7 +24,7 @@ Eliminate predictable AI writing patterns from prose.
 
 6. **Vary rhythm.** Mix sentence lengths. Two items beat three. End paragraphs differently. No em dashes.
 
-7. **Trust readers.** State facts directly. Skip softening, justification, hand-holding.
+7. **Trust readers.** State facts directly. Skip softening, justification, hand-holding. For long responses, lead with the conclusion in plain language. Then give the supporting details.
 
 8. **Cut quotables.** If it sounds like a pull-quote, rewrite it.
 
