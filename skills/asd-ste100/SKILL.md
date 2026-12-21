@@ -1,6 +1,15 @@
 ---
 name: asd-ste100
-description: Use ASD-STE100 as a writing reference when drafting, editing, or reviewing technical documentation such as READMEs, setup and operation guides, maintenance procedures, release notes, and troubleshooting guides. Improve clarity and consistency without changing technical meaning. Apply the corresponding clarity principles to Chinese text without claiming formal English-standard compliance. Do not use for creative writing, marketing copy, unrequested translation, or executable-code changes.
+description: >-
+  Use ASD-STE100 as a writing reference only when the user requests
+  creating, rewriting, or updating technical documentation as a deliverable,
+  such as READMEs, technical specifications, operation manuals, maintenance
+  procedures, release notes, and troubleshooting guides.
+  Apply clarity principles to Chinese documentation without claiming
+  formal compliance. Do not trigger for ordinary Q&A, technical explanations,
+  code changes, code reviews, debugging, code comments, progress updates,
+  or merely reading documentation. Allow explicit invocation for reviews
+  and compliance checks.
 ---
 
 # ASD-STE100 technical documentation reference
