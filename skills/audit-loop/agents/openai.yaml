@@ -1,0 +1,6 @@
+interface:
+  display_name: "代码审计与修复循环"
+  short_description: "每轮由新的独立子代理审计代码，主代理修复并验证，直到复审未发现问题"
+
+policy:
+  allow_implicit_invocation: false

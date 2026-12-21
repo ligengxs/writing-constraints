@@ -2,5 +2,5 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "writing-constraints",
   "version": "1.0.0",
-  "description": "书写约束：技术文档清晰度、去除 AI 写作套路、项目问答笔记。"
+  "description": "改进技术文档和文风，划分代码与文档的职责，支持手动启动代码审计与修复循环。"
 }
