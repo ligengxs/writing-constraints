@@ -8,6 +8,7 @@
 | `stop-slop` | 去除散文和文档中的 AI 写作套路 | 自动选择或显式调用 |
 | `code-doc-separation` | 划分代码、测试、注释和文档的职责 | 自动选择或显式调用 |
 | [`audit-loop`](skills/audit-loop/SKILL.md) | 每轮由新的独立子代理审计，主代理修复并验证，直至没有未解决的问题 | 仅显式调用 |
+| [`parallel-dev-lead`](skills/parallel-dev-lead/SKILL.md) | 维护项目看板，按依赖和冲突风险分派任务，在独立 Git 工作树中并行开发，复核并集成结果 | 仅显式调用 |
 
 ## 安装
 
@@ -38,6 +39,7 @@ codex plugin add writing-constraints@writing-tools
 - 用 `$writing-constraints:stop-slop` 编辑这篇文章，去掉空话和套路句式。
 - 用 `$writing-constraints:code-doc-separation` 检查这次改动中代码和文档的职责划分。
 - 改完代码后发送 `$writing-constraints:audit-loop`。也可以在开发请求中加上它，让审计从首轮实现完成后开始。若独立审计或必要验证受阻，主代理会说明未完成的检查。
+- 发送 `$writing-constraints:parallel-dev-lead` 并列出要处理的问题。主控默认最多同时安排 4 项开发任务。只想查看排期时，可明确要求“仅分析依赖和冲突，暂不开发”。
 
 你可结合 `asd-ste100` 和 `stop-slop` 编辑技术文档。修改文风时，需保留原意、术语和要求强度。编辑中文文档时，可参考清晰度原则，但不能据此声称文档符合 ASD-STE100 英文标准。
 
@@ -52,7 +54,7 @@ codex plugin add writing-constraints@writing-tools
 
 本项目采用 MIT License，详见 [LICENSE](LICENSE)。项目原创内容的版权声明为 `Copyright (c) 2026 ligeng`。
 
-- `asd-ste100` 和 `audit-loop` 使用 `skill-creator` 创建，适用根目录的 MIT 许可证。
+- `asd-ste100`、`audit-loop` 和 `parallel-dev-lead` 使用 `skill-creator` 创建，适用根目录的 MIT 许可证。
 - `stop-slop` 集成自 Hardik Pandya 的作品，同样采用 MIT License。其原有版权声明 `Copyright (c) 2025 Hardik Pandya` 和许可证保留在 [skills/stop-slop/LICENSE](skills/stop-slop/LICENSE)。
 
 复制或分发本项目时，须保留适用的版权声明和许可证文本，包括 `stop-slop` 的原有声明。
